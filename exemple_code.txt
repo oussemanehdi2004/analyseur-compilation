@@ -1,0 +1,17 @@
+program pgcd;
+var  nombre1 : integer;        (* variable qui va contenir le premier nombre *)
+     nombre2 : integer;        (* varibale qui va contenir le deuxième nombre *)
+begin    (* pgcd *)
+
+     readln ( nombre1 );
+     readln ( nombre2 );
+
+     (* calcul du PGCD *)
+     while nombre1 <> nombre2 do  (* PGCD trouvé lorsqu'ils sont égaux *)
+        if nombre1 > nombre2 then (* soustraire le plus petit du plus grand *)
+              nombre1 := nombre1 - nombre2
+        else nombre2 := nombre2 - nombre1;
+
+     writeln (nombre1)
+
+end.

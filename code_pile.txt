@@ -1,0 +1,9 @@
+valeurg x
+empiler 10
+:=
+valeurg y
+valeurd x
+empiler 5
++
+:=
+halte
